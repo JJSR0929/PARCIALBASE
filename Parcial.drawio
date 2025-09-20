@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.1.1">
+  <diagram name="Página-1" id="wGoL5nGmqfR1GPKFSp-t">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.001;entryY=0.608;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="zSBwtM3KRW8sqmoysGYQ-1" target="A7Loo57TL2TAyPcoRTlO-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zSBwtM3KRW8sqmoysGYQ-1" value="id&lt;div&gt;idCancelacion&lt;/div&gt;&lt;div&gt;id Interprete&lt;/div&gt;&lt;div&gt;Duracion&lt;/div&gt;&lt;div&gt;Id Ritmo&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="240" y="400" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-3" value="Interpretacion" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="350" width="90" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-4" target="zSBwtM3KRW8sqmoysGYQ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-4" value="Id&lt;div&gt;Nombre&lt;/div&gt;&lt;div&gt;Id tipoInterprete&lt;/div&gt;&lt;div&gt;Id pais&lt;/div&gt;&lt;div&gt;Foto&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="414" y="220" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-5" value="Interprete" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="190" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-6" target="A7Loo57TL2TAyPcoRTlO-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-6" value="Id&lt;div&gt;Tipo&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="547" y="33" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-7" value="Tipo" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="547" y="3" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-8" target="A7Loo57TL2TAyPcoRTlO-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-8" target="A7Loo57TL2TAyPcoRTlO-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-8" value="Id&lt;div&gt;Nombre&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="370" y="48" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-9" value="Pais" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="18" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-10" value="Id&lt;div&gt;Nombre&lt;/div&gt;&lt;div&gt;Id pais&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="220" y="48" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-11" value="Compositor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="18" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-15" target="A7Loo57TL2TAyPcoRTlO-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-15" value="Id&lt;div&gt;Ritmo&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="280" y="220" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-16" value="Ritmo" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="190" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-17" value="Id Compositor&lt;div&gt;Id Cancion&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="110" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-18" value="Cancion compositor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="80" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.938;entryY=0.019;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-10" target="A7Loo57TL2TAyPcoRTlO-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-20" target="A7Loo57TL2TAyPcoRTlO-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-20" value="Id&lt;div&gt;Titulo&lt;/div&gt;&lt;div&gt;Id Idioma&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="90" y="270" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-21" value="Cancion" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="240" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.005;entryY=0.169;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-20" target="zSBwtM3KRW8sqmoysGYQ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-27" value="Id Interpretacion&amp;nbsp;&lt;div&gt;Id album&lt;/div&gt;&lt;div&gt;Id Formato&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="500" y="380" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-28" value="Grabacion" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="350" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-29" target="A7Loo57TL2TAyPcoRTlO-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-29" value="Id&lt;div&gt;Formato&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="647" y="300" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-30" value="Formato" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="647" y="270" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-32" target="A7Loo57TL2TAyPcoRTlO-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-32" value="Id&lt;div&gt;Nombre&lt;/div&gt;&lt;div&gt;Registro&lt;/div&gt;&lt;div&gt;Id Medio&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="500" y="530" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-33" value="Album" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="500" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-34" target="A7Loo57TL2TAyPcoRTlO-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-34" value="Id&lt;div&gt;Medio&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="647" y="450" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-35" value="Medio" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="647" y="420" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-39" value="Id&lt;div&gt;Idioma&lt;/div&gt;" style="whiteSpace=wrap;html=1;aspect=fixed;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="80" y="500" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="A7Loo57TL2TAyPcoRTlO-40" target="A7Loo57TL2TAyPcoRTlO-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="A7Loo57TL2TAyPcoRTlO-40" value="Idioma" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="470" width="100" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
